@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookingNest - Your Dream Stay Awaits</title>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="/" class="logo">BookingNest</a>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#listings">Listings</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#login" class="btn">Login</a></li>
+                    <li><a href="#signup" class="btn primary">Sign Up</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <h1>Find Your Perfect Home Away From Home</h1>
+                <p>Book unique homes and experiences around the world.</p>
+                <form class="search-form">
+                    <div class="form-group">
+                        <label for="location">Location</label>
+                        <input type="text" id="location" placeholder="Where do you want to go?">
+                    </div>
+                    <div class="form-group">
+                        <label for="check-in">Check In</label>
+                        <input type="date" id="check-in">
+                    </div>
+                    <div class="form-group">
+                        <label for="check-out">Check Out</label>
+                        <input type="date" id="check-out">
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Guests</label>
+                        <input type="number" id="guests" min="1" value="2">
+                    </div>
+                    <button type="submit" class="btn primary">Search</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="listings" class="featured-listings">
+            <div class="container">
+                <h2>Popular Destinations</h2>
+                <div class="listing-grid">
+                    <article class="listing-card">
+                        <img src="placeholder-image-1.jpg" alt="Luxury Villa in Bali">
+                        <h3>Luxury Villa, Bali</h3>
+                        <p class="location">Bali, Indonesia</p>
+                        <p class="price">$500/night</p>
+                        <div class="rating">★★★★★</div>
+                        <a href="#villa-bali" class="btn secondary">View Details</a>
+                    </article>
+                    <article class="listing-card">
+                        <img src="placeholder-image-2.jpg" alt="Cozy Apartment in Paris">
+                        <h3>Cozy Apartment, Paris</h3>
+                        <p class="location">Paris, France</p>
+                        <p class="price">$200/night</p>
+                        <div class="rating">★★★★☆</div>
+                        <a href="#apt-paris" class="btn secondary">View Details</a>
+                    </article>
+                    <article class="listing-card">
+                        <img src="placeholder-image-3.jpg" alt="Mountain Cabin in Aspen">
+                        <h3>Mountain Cabin, Aspen</h3>
+                        <p class="location">Aspen, USA</p>
+                        <p class="price">$350/night</p>
+                        <div class="rating">★★★★★</div>
+                        <a href="#cabin-aspent" class="btn secondary">View Details</a>
+                    </article>
+                    <article class="listing-card">
+                        <img src="placeholder-image-4.jpg" alt="Beachfront Bungalow, Maldives">
+                        <h3>Beachfront Bungalow, Maldives</h3>
+                        <p class="location">Maldives</p>
+                        <p class="price">$700/night</p>
+                        <div class="rating">★★★★★</div>
+                        <a href="#bungalow-maldives" class="btn secondary">View Details</a>
+                    </article>
+                </div>
+                <a href="#all-listings" class="btn primary view-all">View All Listings</a>
+            </div>
+        </section>
+
+        <section id="how-it-works" class="how-it-works-section">
+            <div class="container">
+                <h2>How BookingNest Works</h2>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <div class="icon">🔍</div>
+                        <h3>1. Search & Discover</h3>
+                        <p>Find thousands of unique stays based on your preferences.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="icon">📅</div>
+                        <h3>2. Book Your Stay</h3>
+                        <p>Secure your reservation quickly and easily with our simple booking process.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="icon">🏡</div>
+                        <h3>3. Enjoy Your Trip</h3>
+                        <p>Relax and create unforgettable memories in your perfect temporary home.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <h2>What Our Guests Say</h2>
+                <div class="testimonial-carousel">
+                    <div class="testimonial-item">
+                        <img src="avatar-1.jpg" alt="Guest Name" class="avatar">
+                        <p class="quote">"BookingNest made finding our dream vacation home a breeze! The interface is so intuitive and the selection is incredible."</p>
+                        <p class="author">- Jane D., Traveler</p>
+                    </div>
+                    <div class="testimonial-item">
+                        <img src="avatar-2.jpg" alt="Guest Name" class="avatar">
+                        <p class="quote">"I love how easy it is to compare properties and book. Our stay in Paris was flawless thanks to BookingNest!"</p>
+                        <p class="author">- Mike R., Adventurer</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="call-to-action" class="cta-section">
+            <div class="container">
+                <h2>Ready to Start Your Next Adventure?</h2>
+                <p>Explore amazing places and book your next unforgettable stay.</p>
+                <a href="#listings" class="btn primary large">Browse Properties Now</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-columns">
+                <div class="footer-col">
+                    <h3>BookingNest</h3>
+                    <p>Your trusted platform for booking unique homes and experiences worldwide.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#listings">Listings</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Connect With Us</h3>
+                    <div class="social-links">
+                        <a href="#facebook">Facebook</a>
+                        <a href="#twitter">Twitter</a>
+                        <a href="#instagram">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 BookingNest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
